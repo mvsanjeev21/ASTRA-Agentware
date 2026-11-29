@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lifeops"
+version = "0.0.1"
+description = "LifeOps - autonomous household renewal and obligation agent"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.165.0",
+    "uvicorn==0.54.0",
+    "pydantic==2.14.4",
+    "httpx==0.29.0",
+    "pymupdf==1.28.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.2",
+    "pytest-asyncio==0.26.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,9 @@
+{
+  "cases": [],
+  "dataset": "official",
+  "reason": "Official Trap Pack files were not supplied in this workspace. No organizer email, Discord, or external channel was accessed.",
+  "redistribution_permission": "unknown",
+  "schema_version": "phase5-trap-pack-status-v1",
+  "status": "not_run",
+  "warning": "Do not label internal fixtures as official or claim missing cases passed."
+}

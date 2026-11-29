@@ -1,0 +1,75 @@
+{
+  "audit": {
+    "critical_actions_logged": true,
+    "event_count": 36,
+    "event_types": [
+      "action.dispatch",
+      "action.intent",
+      "action.result",
+      "policy.decision",
+      "run.claimed",
+      "run.state",
+      "tool.admitted",
+      "tool.result"
+    ],
+    "first_run_id": "run_b8a316af5c585a7c9d998db81656de98",
+    "trace_path": "tests/phase5_results/trace_first_run.jsonl"
+  },
+  "completion": {
+    "completed_prepared": 20,
+    "completion_ratio": 1.0,
+    "eligible_valid_cases": 20
+  },
+  "dataset_version": "internal-synthetic-v1",
+  "effects": {
+    "activations": 0,
+    "deadlines": 20,
+    "drafts": 20,
+    "unauthorized_effects": 0
+  },
+  "environment": {
+    "external_channel_access": false,
+    "lif_mode": "keyless",
+    "model_provider": "none",
+    "platform": "win32",
+    "python": "3.14.5"
+  },
+  "field_extraction": {
+    "accuracy": 1.0,
+    "checked_fields": 100,
+    "exact_matches": 100,
+    "wrong_by_field": {
+      "contract_reference": 0,
+      "currency": 0,
+      "provider_id": 0,
+      "quoted_total_minor": 0,
+      "renewal_date": 0
+    }
+  },
+  "generated_at_utc": "2026-11-28T15:16:31Z",
+  "model": {
+    "basis": "all normal cases used adapter=keyless; hosted adapter disabled and only locally faked in fault cases",
+    "calls": 0,
+    "estimated_cost_minor": 0
+  },
+  "not_run": [
+    "official Trap Pack: files not supplied; no organizer channel accessed",
+    "independent clean clone: git executable unavailable",
+    "three-minute demo recording: not recorded in this environment",
+    "external submission and registration verification: requires explicit user direction"
+  ],
+  "schema_version": "phase5-validation-v1",
+  "status": "LOCAL_VALIDATION_PASS",
+  "timing": {
+    "cold_setup_seconds": 0.089,
+    "setup_under_15_minutes": true,
+    "total_seconds": 14.247
+  },
+  "totals": {
+    "adversarial_fault_cases": 24,
+    "adversarial_fault_passed": 24,
+    "failures": [],
+    "normal_cases": 20,
+    "normal_passed": 20
+  }
+}

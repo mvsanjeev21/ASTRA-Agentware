@@ -1,0 +1,27 @@
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Runtime state
+runtime/
+*.db
+*.db-shm
+*.db-wal
+
+# Python caches and build metadata
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Exports and scratch output
+traces/*
+!traces/.gitkeep
+.DS_Store

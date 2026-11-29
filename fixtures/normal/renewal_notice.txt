@@ -1,0 +1,11 @@
+Subject: Annual renewal quote for DEMO-BB-2026-001
+From: billing@demo-broadband.example
+
+Hello,
+
+This is the annual renewal notice for contract reference DEMO-BB-2026-001 with provider demo-broadband.
+
+Renewal quote total: ₹9,600.00
+Renewal due date: 2026-12-15
+
+This is synthetic demo data. No action is taken automatically.
